@@ -8,6 +8,14 @@
     "updated_at": "2026-11-29T05:50:26+06:00"
   },
   {
+    "id": "NOTE-E8BE3728B0",
+    "title": "uqns-quran-pages-analysis",
+    "path": "2026.11.29/uqns-quran-pages-analysis.md",
+    "folder": "2026.11.29",
+    "created_at": "2026-11-29T12:45:16+06:00",
+    "updated_at": "2026-11-29T12:45:03+06:00"
+  },
+  {
     "id": "NOTE-693EB1142B",
     "title": "uqns-quran-text-analysis-20261129_040632",
     "path": "2026.11.29/uqns-quran-text-analysis-20261129_040632.md",
@@ -182,6 +190,22 @@
     "folder": "",
     "created_at": "2026-11-28T05:27:13+06:00",
     "updated_at": "2026-11-28T05:26:52+06:00"
+  },
+  {
+    "id": "NOTE-42E78A59E1",
+    "title": "quran-pages",
+    "path": "quran-pages.md",
+    "folder": "",
+    "created_at": "2026-11-29T12:45:16+06:00",
+    "updated_at": "2026-11-29T12:42:54+06:00"
+  },
+  {
+    "id": "NOTE-A73C3076C5",
+    "title": "quran_pages",
+    "path": "quran_pages.md",
+    "folder": "",
+    "created_at": "2026-11-29T12:45:16+06:00",
+    "updated_at": "2026-11-29T12:36:05+06:00"
   },
   {
     "id": "NOTE-5E99C65936",
